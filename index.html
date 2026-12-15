@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Tiago Ministro, aluno de multimédia.">
+  <title>Tiago Ministro — Portfólio</title>
+  <style>
+    :root { color-scheme: light; --paper: #f7f5ef; --ink: #1c2821; --accent: #354e3d; --line: #cecfc4; --muted: #4e5e53; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; background-color: f9f1dc;;}
+    a { color: inherit; text-underline-offset: .25em; }
+    a:hover { color: #6f725a; }
+    :focus-visible { outline: 3px solid #6f725a; outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+    header, footer { padding-block: 1.4rem; }
+    header { border-bottom: 1px solid var(--line); }
+    footer { border-top: 1px solid var(--line); }
+    .bar, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.5rem; }
+    .bar { justify-content: space-between; }
+    .brand { font-weight: 750; text-decoration: none; }
+    nav a { font-size: .9rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 30%); align-items: center; gap: clamp(2rem, 7vw, 7rem); padding-block: clamp(3rem, 8vw, 7rem); }
+    .hero img { display: block; width: 100%; height: auto; background: #e1e4d9; border-radius: .45rem; }
+    .eyebrow { color: var(--muted); font-family: monospace; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2 { font-family:fantasy; font-weight: 400; line-height: .98; letter-spacing: +.00em; margin: 0; }
+    h1 { font-size: clamp(4.75rem, 8.5vw, 8.5rem); color: #42342c}
+    h2 { font-size: clamp(2.5rem, 6vw, 4.8rem); color: #42342c}
+    h3 { margin: 0 0 .35rem; font-size: 1.15rem; color: #42342c; font-family: monospace}
+    p { font-family: monospace; margin: 0 0 1rem; color: #42342c}
+    .bio { max-width: 59ch; margin-top: 1.6rem; }
+    .skills { font-family: monospace; color: var(--muted); font-size: .9rem; }
+    .button { display: inline-block; margin-top: .5rem; padding: .65rem 1rem; border-radius: .3rem; background: var(--accent); font-family: monospace; color: #42342c; background-color: #e8ac65; text-decoration: none;}
+    .button:hover { background: #ffcb69; color: #42342c; }
+    .section { border-top: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); gap: 1.5rem; margin-top: 1.6rem; }
+    article, figure { min-width: 0; margin: 0; }
+    article p { color: var(--muted); }
+    .media { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #e4e6dc; border-radius: .35rem; margin: 0 0 .85rem; }
+    video.media { aspect-ratio: 16 / 9; object-fit: contain; background: #24352b; }
+    .pending { display: grid; place-items: center; padding: 1rem; text-align: center; color: var(--muted); height: 100%; }
+    figcaption { font-size: .9rem; }
+    @media (max-width: 640px) {
+      .wrap { width: calc(100% - 2rem); }
+      .hero { grid-template-columns: 1fr; }
+      .hero img { max-width: 250px; }
+    }
+    .carousel{
+      width: 100%;
+      overflow-x: auto;
+      margin: 3em auto;
+      display: flex;
+      gap: .2em;
+    }
+    .card{
+      display: block;
+      width: 35%;
+      object-fit: cover;
+      margin: 0 0 .5em;
+      padding: 1em;
+      border-radius: 1.5em;
+      align-content: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap bar" style="font-family: monospace;">
+      <a class="brand" href="#sobre">Tiago Ministro</a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre-mim">Sobre mim</a>
+        <a href="#video">Vídeo</a>
+        <a href="#fotografia">Fotografia</a>
+        <a href="#design">Design</a>
+        <a href="#projetos">Outros Projetos</a>
+        <a href="#contactos">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="sobre" aria-labelledby="nome">
+      <div>
+        <p class="eyebrow">· Portfólio Pessoal</p>
+        <h1 id="nome"><b>Tiago</b></h1>
+        <h1 id="nome" style="color: #6f725a"><i>Ministro.</i></h1>
+      </div>
+      <div class="bio">
+          <br><p>Estudo Desenvolvimento de Produtos Multimédia no ISTEC. A edição de vídeo, o design e o desenvolvimento web são as áreas em que mais gosto de trabalhar.</p><br><br>
+          <!--Pais-->
+          <p style="float: left"><b>País</b></p>
+          <p style="float: right"><b>Portugal</b></p>
+          <p style="margin: 0 auto; width: 160px;"><b>·</b></p><br>
+          <!--Areas-->
+          <p style="float: left"><b>Áreas</b></p>
+          <p style="float: right"><b>Multimédia/Programação</b></p>
+          <p style="margin: 0 auto; width: 160px;"><b>·</b></p>
+      </div>
+      <p class="skills"> Adobe Illustrator · Adobe Lightroom · Figma · Godot Engine · Unity · HTML/CSS · DaVinci Resolve</p>
+      <a class="button" href="#video"><b>Meus Projetos ↘</b></a>
+      <!-- <img src="media/" alt="Foto Retrato" width="337" height="449"> -->
+    </section>
+
+    <!--Sobre Mim-->
+    <section class="section" id="sobre-mim" aria-labelledby="titulo-sobre-mim">
+      <h2 id="titulo-sobre-mim">Sobre Mim</h2>
+      <div class="grid">
+        <article>
+          <div class="bio">
+            <p>Sou um estudante da área de multimédia que também têm um lado de programação, adoro fazer parte de todo o tipo de projetos e sempre tive o hábito de "criar" e customizar as minhas próprias coisas da minha forma.
+            Para além dos estudos, sou desenvolvedor de jogos e artista digital autodidata, em que tento o meu melhor para criar experiências dinâmicas e ilustrações apelativas aos outros. Também tenho experiência em design para marketing, como panfletos, cartazes, banners.</p>
+            <a class="button" href="#contactos"><b>Entrar em contacto ↘</b></a>
+          </div>
+        </article>
+        <article>
+        </article>
+        <article>
+          <img src="media/outros-projetos/retrato.jpg" alt="Retrato de Tiago Ministro" width="337" height="449">
+        </article>
+      </div>
+      
+    </section>
+
+    <!--Video-->
+    <section class="section" id="video" aria-labelledby="titulo-video">
+      <h2 id="titulo-video">Vídeo</h2>
+      <div class="grid">
+        <article>
+          <!-- Coloca o primeiro MP4 na pasta media/videos ou altera o src. -->
+            <iframe class="media" width="560" height="315" src="https://www.youtube.com/embed/nYlEhxS4PiI" frameborder="0" allowfullscreen aria-labelledby="curta-2">
+          </iframe>
+          <h3 id="curta-1">Anúncio Stop Motion - Huion</h3>
+          <p>Projeto académico</p>
+        </article>
+        <article>
+          <iframe class="media" width="560" height="315" src="https://www.youtube.com/embed/0XrhQ-uDW9I" frameborder="0" allowfullscreen aria-labelledby="curta-2">
+          </iframe>
+          <h3 id="curta-2">Criação de Grafismos - Documentário</h3>
+          <p>Projeto académico</p>
+        </article>
+      </div>
+      <p class="skills"><br>Participação na filmagem, criação de roteiros/storyboards, escrita criativa e anotação.</p>
+    </section>
+
+    <!--Fotografia-->
+    <section class="section" id="fotografia" aria-labelledby="titulo-fotografia">
+      <h2 id="titulo-fotografia">Fotografia</h2>
+      <div class="grid">
+        <iframe 
+          src="https://drive.google.com/file/d/1O8wiOFUsEhNrEhgkm4j2lsA_SCQodHc2/preview?usp=sharing" 
+          width="100%" 
+          height="600px" 
+          style="border: none;">
+        </iframe>
+        <iframe 
+          src="https://drive.google.com/file/d/1rnuHePl73imldAEe9QzWw11OD3fj5Tey/preview?usp=sharing" 
+          width="100%" 
+          height="600px" 
+          style="border: none;">
+        </iframe>
+      </div>
+      <div class="grid">
+        <h3 id="curta-1">Experimento de primeiro portfólio</h3>
+        <h3 id="curta-1">Portfólio de estudo - Beleza da Vegetação</h3>
+      </div>
+      <div class="grid">
+        <p>Projeto académico</p>
+        <p>Projeto académico</p>
+      </div>
+    </section>
+
+    <!--Design-->
+    <section class="section" id="design" aria-labelledby="titulo-design">
+      <h2 id="titulo-design">Design</h2>
+      <div class="grid">
+        <article>
+          <iframe
+            src="https://drive.google.com/file/d/1-TF6Qo8IzC80cLplDWPHgkI0giTCzgut/preview?usp=drive_link" 
+            width="100%" 
+            height="600px" 
+            style="border: none; margin-bottom: 1.5em;">
+          </iframe>
+          <h3>Manual de Normas de uma Marca Fictícia</h3>
+          <!-- Descreve o projeto e adiciona uma ligação para o website, se disponível. -->
+        </article>
+        <article>
+          <iframe
+            src="https://drive.google.com/file/d/1nF2XG4UbALJuYWI7zGSy08A8bGyRBUTP/preview?usp=drive_link" 
+            width="100%" 
+            height="600px" 
+            style="border: none;; margin-bottom: 1.5em;">
+          </iframe>
+          <h3>Desdubrável para uma Marca Fictícia</h3>
+          <!-- Descreve o projeto e adiciona uma ligação para o website, se disponível. -->
+        </article>
+      </div>
+    </section>
+
+    <!--Outros Projetos-->
+    <section class="section" id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="projetos">Outros Projetos</h2>
+      <!--Videojogos-->
+      <div class="carousel">
+            <img class="card" src="media/outros-projetos/ui1.png"/>
+            <img class="card" src="media/outros-projetos/ui2.png"/>
+            <img class="card" src="media/outros-projetos/ui4.png"/>
+            <img class="card" src="media/outros-projetos/wtr.png"/>
+            <img class="card" src="media/outros-projetos/wtr2.png"/>
+            <img class="card" src="media/outros-projetos/wtr3.png"/>
+      </div>
+      <h3>Desenvolvedor de Videojogos</h3>
+      <p>Desenvolvo pequenos projeto de videojogos, tanto pessoais como para "game jams".<br>Meus Projetos itch.io: <a href="https://mikakyu.itch.io/">https://mikakyu.itch.io/</a> ↘</p>
+      <!--Artist-->
+      <div class="carousel">
+            <img class="card" src="media/outros-projetos/Tadaru.png"/>
+            <img class="card" src="media/outros-projetos/Mikakyu.png"/>
+            <img class="card" src="media/outros-projetos/Webby.png"/>
+            <img class="card" src="media/outros-projetos/El condor pasa.png"/>
+            <img class="card" src="media/outros-projetos/Mismagius & Espurr.png"/>
+      </div>
+      <h3>Artista Digital</h3>
+      <p>Faço ilustrações e designs originais de personagens em desenho digital.<br>Meu Instagram de Artista: <a href="http://instagram.com/the.mikakyu/">http://instagram.com/the.mikakyu/</a> ↘</p>
+    </section>
+
+  <!--Contactos-->
+    <section class="section" id="contactos" aria-labelledby="titulo-contactos">
+      <h2 id="titulo-contactos">Contactos</h2>
+      <div class="grid">
+        <article>
+          <div class="bio">
+            <p style="color: #241B28;">Disponível para a escrita de roteiros, fotografias, design de identidade visual (panfletos, desdubraveis, pacotes), criação de videojogos, design de personagense e outros produtos multimédia!!</p>
+          </div>
+          <a class="button" href="mailto:tiago.ministro@my.istec.pt"><p class="eyebrow" style="color: #241B28;">Email</p> tiago.ministro@my.istec.pt ↘</a>
+          <a class="button" href="http://instagram.com/the.mikakyu/"><p class="eyebrow" style="color: #241B28;">Instagram</p> @the.mikakyu ↘</a>
+        </article>
+        <article style="margin-left: 10em;">
+          <h1 id="nome" style="color: #6f725a; font-size: 5em;"><b>Trabalhar</b></h1>
+          <h1 id="nome" style="font-size: 5em;"><i>Comigo?</i></h1>
+        </article>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap bar" style="font-family: monospace;">
+      <a class="brand" href="#sobre">Tiago Ministro</a>
+      <a href="#sobre">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
